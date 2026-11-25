@@ -1,0 +1,28 @@
+body {
+    background-color: #580303;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+header {
+    background-color: #222222;
+    padding: 15px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
